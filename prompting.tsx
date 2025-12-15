@@ -193,7 +193,7 @@ export function PromptingIsAllYouNeed() {
     return {
       COLOR: isDark ? "#FFFFFF" : "#000000",
       HIT_COLOR: isDark ? "#333333" : "#CCCCCC",
-      BACKGROUND_COLOR: isDark ? "#000000" : "#FFFFFF",
+      BACKGROUND_COLOR: isDark ? "#1a4d1a" : "#90EE90",
       BALL_COLOR: isDark ? "#FFFFFF" : "#000000",
       PADDLE_COLOR: isDark ? "#FFFFFF" : "#000000",
     }
